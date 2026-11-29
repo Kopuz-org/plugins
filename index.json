@@ -70,6 +70,77 @@
         "url": "https://github.com/FormalSnake/kopuz-plugin-spotify/releases/download/v0.1.1/plugin.wasm",
         "sha256": "9495620c9bdabd5634b54ce09a2827580dbc3ddd6074e7b3103e7f183018ac2b"
       }
+    },
+    {
+      "id": "audiomuse",
+      "name": "AudioMuse-AI",
+      "version": "0.1.0",
+      "api": "0.2",
+      "description": "Music by sound from your AudioMuse-AI server: radio, search by description, your sound and what albums and artists sound like.",
+      "author": "shrippen",
+      "homepage": "https://github.com/shrippen/kopuz-audiomuse",
+      "services": [],
+      "network": [
+        "$server"
+      ],
+      "integration": true,
+      "playback": "control",
+      "library": "read",
+      "manifest": {
+        "url": "https://github.com/shrippen/kopuz-audiomuse/releases/download/v0.1.0/kopuz-plugin.toml",
+        "sha256": "bb9766b358a52288fe38ba9724e63c601c7e4fde8aee090efec4779ddd37858d"
+      },
+      "component": {
+        "url": "https://github.com/shrippen/kopuz-audiomuse/releases/download/v0.1.0/plugin.wasm",
+        "sha256": "945d4603ab4429426981d01983daf15e064737040b2ed6516fd171982e5ce031"
+      }
+    },
+    {
+      "id": "buttplug",
+      "name": "Buttplug.io",
+      "version": "0.1.0",
+      "api": "0.2",
+      "description": "Drives devices through Intiface Central, following the loudness, the bass or the beat of the music.",
+      "author": "shrippen",
+      "homepage": "https://github.com/shrippen/kopuz-buttplug",
+      "services": [],
+      "network": [
+        "$server"
+      ],
+      "integration": true,
+      "manifest": {
+        "url": "https://github.com/shrippen/kopuz-buttplug/releases/download/v0.1.0/kopuz-plugin.toml",
+        "sha256": "a206f6fc0f5b34e0d643ce09030ea92568b74cbe2f533c9abb2f1ddf9d30476a"
+      },
+      "component": {
+        "url": "https://github.com/shrippen/kopuz-buttplug/releases/download/v0.1.0/plugin.wasm",
+        "sha256": "3134a8cdc4079eb2be7fc378b5638d989149033bab7838e01752088c7745c3a6"
+      }
+    },
+    {
+      "id": "smartmix",
+      "name": "Smart mix",
+      "version": "0.1.0",
+      "api": "0.2",
+      "description": "Mixes into the next track on the beat, as AudioMuse-AI plans it or from its own analysis.",
+      "author": "shrippen",
+      "homepage": "https://github.com/shrippen/kopuz-smartmix",
+      "services": [],
+      "network": [
+        "$server"
+      ],
+      "integration": true,
+      "library": "read",
+      "audio": "read",
+      "storage": "own",
+      "manifest": {
+        "url": "https://github.com/shrippen/kopuz-smartmix/releases/download/v0.1.0/kopuz-plugin.toml",
+        "sha256": "cea0f098c12caedafcc6a84a9ec0ae35627b13e3a5fb79a8221ce62b29945d41"
+      },
+      "component": {
+        "url": "https://github.com/shrippen/kopuz-smartmix/releases/download/v0.1.0/plugin.wasm",
+        "sha256": "4f806850a090cda6dc67584851f0c18392ad2b123180e43f984c52449d6ab974"
+      }
     }
   ]
 }

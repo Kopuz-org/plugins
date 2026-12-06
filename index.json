@@ -156,6 +156,7 @@
         "www.last.fm"
       ],
       "integration": true,
+      "storage":"own",
       "manifest": {
         "url": "https://github.com/yofukashino/kopuz-lastfm/releases/download/v0.1.0/kopuz-plugin.toml",
         "sha256": "e3897da01851c46f633316247e5b2a0ef4dc79f065621a7b46ca19c3e723ed34"

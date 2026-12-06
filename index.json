@@ -49,11 +49,11 @@
     {
       "id": "spotify-premium",
       "name": "Spotify Premium",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "api": "0.2",
       "description": "Your Spotify library, liked songs and playlists, with search across the catalogue. Playback needs Spotify Premium.",
       "author": "FormalSnake",
-      "homepage": "https://github.com/FormalSnake/kopuz-plugin-spotify",
+      "homepage": "https://github.com/temidaradev/kopuz-plugin-spotify",
       "services": [
         "spotify-premium"
       ],
@@ -63,12 +63,12 @@
         "*.scdn.co"
       ],
       "manifest": {
-        "url": "https://github.com/FormalSnake/kopuz-plugin-spotify/releases/download/v0.1.1/kopuz-plugin.toml",
-        "sha256": "8ed7e1825d9b32335da70225365071eacda48497583f06d9e1c9a45f1f243ae3"
+        "url": "https://github.com/temidaradev/kopuz-plugin-spotify/releases/download/v0.1.2/kopuz-plugin.toml",
+        "sha256": "951dffa07d36a6ab10a55d624befc73256d787f3f3c3edfc679f2fd66f3daa83"
       },
       "component": {
-        "url": "https://github.com/FormalSnake/kopuz-plugin-spotify/releases/download/v0.1.1/plugin.wasm",
-        "sha256": "9495620c9bdabd5634b54ce09a2827580dbc3ddd6074e7b3103e7f183018ac2b"
+        "url": "https://github.com/temidaradev/kopuz-plugin-spotify/releases/download/v0.1.2/plugin.wasm",
+        "sha256": "f4c875261ca77a51b600b2d126ad0a115f631cb57f3792a4c4600c28015714db"
       }
     },
     {

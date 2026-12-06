@@ -156,11 +156,11 @@
         "www.last.fm"
       ],
       "manifest": {
-        "url": "https://github.com/yofukashino/kopuz-lastfm/releases/download//kopuz-plugin.toml",
+        "url": "https://github.com/yofukashino/kopuz-lastfm/releases/download/v0.1.0/kopuz-plugin.toml",
         "sha256": "e3897da01851c46f633316247e5b2a0ef4dc79f065621a7b46ca19c3e723ed34"
       },
       "component": {
-        "url": "https://github.com/yofukashino/kopuz-lastfm/releases/download//plugin.wasm",
+        "url": "https://github.com/yofukashino/kopuz-lastfm/releases/download/v0.1.0/plugin.wasm",
         "sha256": "a523b4db76202c1afb7692fa82418a328483c82777706223244bcea6fd7bda28"
       }
     }

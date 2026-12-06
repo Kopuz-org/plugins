@@ -141,6 +141,28 @@
         "url": "https://github.com/shrippen/kopuz-smartmix/releases/download/v0.1.1/plugin.wasm",
         "sha256": "bb97e30bdde6f74e9a0c6945f507941a8142b374e1a04400bf01fd06aaf22d17"
       }
+    },
+    {
+      "id": "lastfm",
+      "name": "last.fm",
+      "version": "0.1.0",
+      "api": "0.2",
+      "description": "Scrobbles what you play to Last.fm and updates your now playing.",
+      "author": "Nanakusa",
+      "homepage": "https://github.com/yofukashino/kopuz-lastfm",
+      "services": [],
+      "network": [
+        "ws.audioscrobbler.com",
+        "www.last.fm"
+      ],
+      "manifest": {
+        "url": "https://github.com/yofukashino/kopuz-lastfm/releases/download//kopuz-plugin.toml",
+        "sha256": "e3897da01851c46f633316247e5b2a0ef4dc79f065621a7b46ca19c3e723ed34"
+      },
+      "component": {
+        "url": "https://github.com/yofukashino/kopuz-lastfm/releases/download//plugin.wasm",
+        "sha256": "a523b4db76202c1afb7692fa82418a328483c82777706223244bcea6fd7bda28"
+      }
     }
   ]
 }

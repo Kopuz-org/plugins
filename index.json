@@ -27,8 +27,8 @@
     {
       "id": "koposu",
       "name": "koposu",
-      "version": "0.1.0",
-      "api": "0.1",
+      "version": "0.2.0",
+      "api": "0.2",
       "description": "Your osu!lazer and osu!stable song libraries, played from the folders they are in.",
       "author": "temidaradev",
       "homepage": "https://github.com/temidaradev/koposu",
@@ -38,12 +38,12 @@
       "network": [],
       "folders": "read",
       "manifest": {
-        "url": "https://github.com/temidaradev/koposu/releases/download/v0.1.0/kopuz-plugin.toml",
-        "sha256": "a0c6f3aff572836baaace77dc5dca44a3fddc1f3525294127378e4d580b35b01"
+        "url": "https://github.com/temidaradev/koposu/releases/download/v0.2.0/kopuz-plugin.toml",
+        "sha256": "e1cef9bcdce50b01522edc7bed9ee9d1de9f3549fc167ae1d3289dfc45a19f56"
       },
       "component": {
-        "url": "https://github.com/temidaradev/koposu/releases/download/v0.1.0/plugin.wasm",
-        "sha256": "ff7f5a2f61dcf8e9f7c3f120b98641a29d3889e184c40884eecd9273d6f83813"
+        "url": "https://github.com/temidaradev/koposu/releases/download/v0.2.0/plugin.wasm",
+        "sha256": "6ebb3e86ee265dc8f63b2cd9d81f69707bb959e8e58e05dcadb88b17ea3ca0bc"
       }
     },
     {
